@@ -54,3 +54,4 @@ A: Yes — automatically adjusts when Vanguard updates.
 ---
 
 *Use for educational and research purposes only.*
+ 
